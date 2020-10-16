@@ -1,12 +1,19 @@
-# Step 1: setup your environment
-
-https://openeo.org/documentation/1.0/python/#installation
+# Step 1: Setup your environment
 
 This exercise will use a Jupyter notebook, but it's also possible to copy paste the code into a regular script.
 
-Managed Jupyter notebook environments can also be used, this may require you to register for an account.
-Example: https://notebooks.terrascope.be
-Note that all you need is Python > 3.6 and the ability to install packages.
+Managed Jupyter notebook environments can also be used (e.g. https://notebooks.terrascope.be),
+this may require you to register for an account.
+
+You just need a Python environment (3.6 or higher) and the ability to install packages.
+
+Install the openEO Python client package in your environment, e.g. with:
+
+    pip install openeo
+
+You should now be able to import it in your notebook or script as follows:
+
+    import openeo
 
 # Step 2: Get the notebook
 
