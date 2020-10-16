@@ -17,10 +17,15 @@ You should now be able to import it in your notebook or script as follows:
 
 # Step 2: Get the notebook
 
-https://github.com/Open-EO/openeo-usecases/blob/master/vito_phenology_usecase/notebook/data_fusion.ipynb
+Download the `data_fusion.ipynb` notebook hosted at
 
-This notebook runs on the backend at https://openeo.vito.be/openeo/
-Other backends may work, but keep in mind that names of data collections and supported processes will need to be adjusted!
+> https://github.com/Open-EO/openeo-usecases/blob/master/vito_phenology_usecase/notebook/data_fusion.ipynb
+
+e.g. open [this "raw" link](https://raw.githubusercontent.com/Open-EO/openeo-usecases/master/vito_phenology_usecase/notebook/data_fusion.ipynb) in your browser and user "Save As" to download it.
+
+
+This notebook uses the VITO openEO backend at https://openeo.vito.be/openeo/
+Other openEO backends may work, but keep in mind that names of data collections and supported processes will need to be adjusted!
 
 Find your preferred backend at: https://hub.openeo.org/
 
