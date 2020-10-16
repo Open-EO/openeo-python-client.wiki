@@ -26,6 +26,8 @@ Try to run the initial connection steps in the notebook or your IDE.
 
 # Step 4 Try to download a very simple example
 
+_Learning goal: learn how to work in an interactive manner, and debug your code._
+
 The notebook constructs a complex workflow, but when developing and debugging, you often want to check intermediate results.
 Please try this.
 
@@ -41,6 +43,8 @@ You will have to choose a format:
 - GTiff (GeoTiff) is suitable for single dates, but does not support timeseries very well. (It will return data for some date.)
 - NetCDF does support full timeseries, but the format is somewhat more complex.
 
+API docs: https://open-eo.github.io/openeo-python-client/basics.html#example-simple-band-math
+
 ## 4.2 Download timeseries
 
 Downloading an aggregated timeseries for an area of interest is another great way to explore a dataset:
@@ -49,4 +53,11 @@ https://open-eo.github.io/openeo-python-client/basics.html#example-retrieving-ag
 
 It can give you a sense of how much data is available, and how the signal behaves for your area of interest.
 
+**Warning**
+When debugging, it is recommmended to always work on smaller areas, also the time range can be limited. This improves interactivity, and avoids a network timeout when connecting with the backend.
+
+When you do experience timeouts, and tuning parameters does not work, have a look at using batch jobs:
+https://open-eo.github.io/openeo-python-client/basics.html#managing-jobs-in-openeo
+
+Note that the performance of requests can depend on the backend!
 
