@@ -24,7 +24,7 @@ Future warning: backends will allow you to log in with your institution (edugain
 
 Try to run the initial connection steps in the notebook or your IDE.
 
-# Step 4 Try to download a very simple example
+# Step 4: Try to download a very simple example
 
 _Learning goal: learn how to work in an interactive manner, and debug your code._
 
@@ -61,3 +61,14 @@ https://open-eo.github.io/openeo-python-client/basics.html#managing-jobs-in-open
 
 Note that the performance of requests can depend on the backend!
 
+# Step 5: Examine UDF's
+
+At this point, you know how to use so called 'predefined' functions, and are able to download and inspect intermediate results.
+The next level of usage is mastering user defined functions: https://open-eo.github.io/openeo-python-client/udf.html
+
+This example uses two UDF's: one that users Tensorflow, the other one applies Szavitky Golay smoothing.
+Try to understand how this works, or adjust them if you feel like a challenge!
+
+# Step 6: Play around
+
+If you've gotten here, you've already mastered the most important openEO concepts, so play around, read the docs, and see where it gets you.
